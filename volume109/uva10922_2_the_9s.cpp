@@ -7,7 +7,7 @@ int main()
     while(cin>>n&&n!="0")
     {
         int sum=0;
-        for(int i=0;i<n.length();i++)
+        for(size_t i=0;i<n.length();i++)
         { //string位數和
             sum+=(n[i]-'0');
         }

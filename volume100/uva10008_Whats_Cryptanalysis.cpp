@@ -12,7 +12,7 @@ int main()
         string s;
         getline(cin,s);
         //Count the number of occurrences of each letter
-        for(int i=0;i<=s.length();i++)
+        for(size_t i=0;i<s.length();i++)
         {
             if('A'<=s[i]&&s[i]<='Z') {
                 table[s[i]-'A']++;

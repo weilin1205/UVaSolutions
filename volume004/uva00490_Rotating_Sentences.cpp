@@ -4,7 +4,8 @@ using namespace std;
 int main()
 {
     string s[101];
-    int k=0,maxlen=0;
+    int k=0;
+    size_t maxlen=0;
     while(getline(cin,s[k]))
     {
         if(s[k].length()>maxlen)
@@ -12,7 +13,7 @@ int main()
         k++;
     }
     //output
-    for(int i=0;i<maxlen;i++)
+    for(size_t i=0;i<maxlen;i++)
     {
         for(int j=k-1;j>=0;j--)
         {

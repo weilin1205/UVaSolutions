@@ -5,7 +5,7 @@ int main() {
     set<string> s;
     while(cin>>str) {
         string tmp;
-        for(int i=0;i<=str.size();i++) {
+        for(size_t i=0;i<=str.size();i++) {
             if(isalpha(str[i])) { 
                 tmp+=tolower(str[i]);
             } else if(tmp!="") {

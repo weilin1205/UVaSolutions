@@ -6,7 +6,7 @@ int main() {
     string str;
     while(getline(cin,str)) {
         string ans;
-        for(int i=0;i<str.size();i++) {
+        for(size_t i=0;i<str.size();i++) {
             if(str[i]==' ') ans+=' ';
             else ans+=table[table.find(str[i])-1];
         }

@@ -7,7 +7,7 @@ int main()
     while(cin>>x)
     {
         long long int a[200000],f;
-        int n,i;
+        int n;
         //intput
         for(n=0;;n++) {
             cin>>a[n];

@@ -12,9 +12,9 @@ int main() {
         sort(v.begin(),v.end(),greater<int>());
     
         long long int res=0;
-        for (int i = 0; i < v.size(); i++) {
+        for (size_t i = 0; i < v.size(); i++) {
             long long int power = 1;
-            for (int j = 0; j < i + 1; j++) {
+            for (size_t j = 0; j < i + 1; j++) {
                 power *= v[i];
             }
             res += 2 * power;

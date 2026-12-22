@@ -7,7 +7,7 @@ int main()
     while(cin>>s)
     {   
         int k=0,sum=0,max=1,N;
-        for(int i=0;i<s.length();i++)
+        for(size_t i=0;i<s.length();i++)
         {
             if('0'<=s[i]&&s[i]<='9') {// (char)0~9 換成 (int)0~9
                 k=s[i]-'0';}

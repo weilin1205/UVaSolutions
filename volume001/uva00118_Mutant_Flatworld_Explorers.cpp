@@ -3,7 +3,7 @@
 using namespace std;
 int main()
 {
-    int X,Y,x,y,i,j,k;
+    int X,Y,x,y,k;
     int d[5]={0,1,2,3},id; //id=integer direction
     char c[5]={'N','E','S','W'},cd;
     cin>>X>>Y; //設置世界邊界座標
@@ -20,7 +20,7 @@ int main()
         cin>>cmd;
         //處理指令
         int flag=1;
-        for(j=0;j<cmd.length();j++)
+        for(size_t j=0;j<cmd.length();j++)
         {
             if(cmd[j]=='F') //若為輸入前進指令
             {

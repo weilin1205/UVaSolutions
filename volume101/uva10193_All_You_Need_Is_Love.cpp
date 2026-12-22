@@ -15,12 +15,12 @@ int main()
         string a,b;
         cin>>a>>b;
         //string_to_integer
-        for(int i=0;i<a.length();i++)
+        for(size_t i=0;i<a.length();i++)
         {
             int ia=a[i]-'0';
             n1+=ia*pow(2,a.length()-1-i);
         }
-        for(int i=0;i<b.length();i++)
+        for(size_t i=0;i<b.length();i++)
         {
             int ib=b[i]-'0';
             n2+=ib*pow(2,b.length()-1-i);

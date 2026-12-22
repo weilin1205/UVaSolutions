@@ -7,7 +7,7 @@ int main()
     string s2;
     while(getline(cin,s2))
     {
-        for(int i=0;i<s2.length();i++) 
+        for(size_t i=0;i<s2.length();i++) 
         {   
             if(s2[i]>='A'&&s2[i]<='Z') 
                 s2[i]=tolower(s2[i]); //將大寫char轉換為小寫char
