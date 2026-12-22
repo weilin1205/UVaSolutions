@@ -9,24 +9,10 @@ int main()
         if(s1==" "||s2==" ") {
             cout<<" "<<endl;
             continue;}
-        for(int i=0;i<s1.length();i++)
-        {
-            for(int j=0;j<s2.length();j++)
-            {
-                if(s1[i]==s2[j]) {
-                s=s+s1[i];
-                s1.erase(i,1); //擦掉該字避免重複查找
-                //刪除s1中下標為i的1個字符
-                s2.erase(j,1); //擦掉該字避免重複查找
-                //刪除s2中下標為j的1個字符
-                /*原本的硬幹法
-                s1[i]=-1;
-                s2[j]=-2;
-                */
-                }
-            }
-        }
-        sort(s.begin(),s.end());
+        //兩字串排序後取交集，重複的字母會依兩邊較少的次數保留，結果也已照字母順序排列
+        sort(s1.begin(),s1.end());
+        sort(s2.begin(),s2.end());
+        set_intersection(s1.begin(),s1.end(),s2.begin(),s2.end(),back_inserter(s));
         cout<<s<<endl;
         s1.clear(),s2.clear(),s.clear();
     }
