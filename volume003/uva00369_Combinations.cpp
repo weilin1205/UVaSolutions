@@ -4,7 +4,9 @@ using namespace std;
 int main()
 {
     //dp遞迴建表
-    long long int c[105][105]; //c[n][m]=k (在n個物品中取出m個的方法有k種)
+    //c[n][m]=k (在n個物品中取出m個的方法有k種)
+    //題目保證答案放得進32位元，但表中其他格會溢位，用unsigned才不是未定義行為
+    unsigned long long c[105][105];
     memset(c,0,sizeof(c)); //初始化為全0
     for(int i=1;i<=100;i++)
     {
@@ -23,7 +25,7 @@ int main()
     }
     //input
     int n,m;
-    while((cin>>n>>m)&&!(n==0&m==0))
+    while((cin>>n>>m)&&!(n==0&&m==0))
     {
         //output (讀入n,m，查表輸出)
         cout<<n<<" things taken "<<m<<" at a time is "<<c[n][m]<<" exactly.\n";
