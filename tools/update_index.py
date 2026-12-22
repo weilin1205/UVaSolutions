@@ -36,6 +36,11 @@ WRITE_UPS = {
     11934: "/posts/uva11934/",
 }
 
+# Titles for files whose name has the wrong one; renaming them would break links from the blog.
+TITLES = {
+    10056: "What is the Probability?",
+}
+
 FILE_RE = re.compile(r"^uva0*(\d+)_(.+?)(?:_v(\d+))?\.cpp$")
 
 
@@ -54,7 +59,7 @@ def build_table() -> str:
             continue
         number = int(m.group(1))
         solutions[number].append((int(m.group(3) or 1), path))
-        titles.setdefault(number, m.group(2).replace("_", " "))
+        titles.setdefault(number, TITLES.get(number) or m.group(2).replace("_", " "))
 
     rows = [
         "| Problem | Title | Solution | Test data | Write-up |",

@@ -1,4 +1,4 @@
-//Rotating Sentences
+//TEX Quotes
 #include <bits/stdc++.h>
 using namespace std;
 int main()
