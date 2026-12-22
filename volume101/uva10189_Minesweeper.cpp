@@ -28,9 +28,9 @@ int main()
                 else
                 {
                     int sum=0;
-                    for(int y=i-1;y<=i+1;y++)
+                    for(int y=max(i-1,0);y<=min(i+1,r-1);y++) //不超出地圖邊界
                     {
-                        for(int x=j-1;x<=j+1;x++)
+                        for(int x=max(j-1,0);x<=min(j+1,c-1);x++)
                         {
                             if(table[y][x]=='*') sum++;
                         }
