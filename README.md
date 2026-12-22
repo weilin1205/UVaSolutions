@@ -22,7 +22,15 @@ If these solutions help you, a ⭐ on this repository is appreciated.
 
 ## 🧪 Testing a solution
 
-Run a solution against the test data before submitting it to the judge:
+Check every solution, or only some problems, against the test data (needs Python 3 and g++):
+
+```bash
+python tools/run_tests.py
+python tools/run_tests.py 100 10041
+python tools/run_tests.py --strict   # also trap out-of-range indexes and signed overflow
+```
+
+Or run one by hand:
 
 ```bash
 g++ -std=c++17 -O2 volume100/uva10041_Vitos_Family.cpp -o sol
