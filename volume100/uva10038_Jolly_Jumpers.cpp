@@ -13,7 +13,8 @@ int main()
         //記錄相鄰數字的差，有出現過便標上1
         int check[3005]={0};
         for(int i=1;i<n;i++) {
-            check[abs(table[i+1]-table[i])]=1; }
+            int diff=abs(table[i+1]-table[i]);
+            if(diff<n) check[diff]=1; } //差大於n-1時不可能是答案，也會超出陣列範圍
         //判斷check數列中是否由1~n-1都是1
         for(int i=1;i<n;i++) {
             if(check[i]!=1) {
